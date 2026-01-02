@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KELUARAG ERWIN & ATIN </title>
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #ffecd2, #fcb69f);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2em;
+      opacity: 0.9;
+    }
+
+    /* Navigasi */
+    nav {
+      background: #ffb6b6;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav ul li {
+      margin: 10px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 15px;
+      transition: background 0.3s;
+    }
+
+    nav ul li a:hover {
+      background: #ffffff;
+      color: #ff6f61;
+      border-radius: 5px;
+    }
+
+    /* Konten */
+    main {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section {
+      margin-bottom: 60px;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #6a11cb;
+      border-bottom: 3px solid #2575fc;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    /* Galeri */
+    .gallery .photos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+    }
+
+    /* Kontak */
+    #kontak p {
+      margin: 8px 0;
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(135deg, #2575fc, #6a11cb);
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    footer p {
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>KELUARGA ERWIN & ATIN</h1>
+    <p>WELCOME TO HOME DIGITAL!</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#profil">Profil</a></li>
+      <li><a href="#galeri">Galeri</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="profil">
+      <h2>Profil Keluarga</h2>
+      <p>Kami adalah keluarga yang suka dengan hewan terutama kucing.</p>
+      <p>Daftar Anggota<p>
+      <p>-Erwin Wishnutomo
+      <p>-Supri ATIN
+      <p>-Irsyad Azharrahman
+      <p>-Nadila RezkiArinta
+    </section>
+
+    <section id="galeri" class="gallery">
+      <h2>Galeri Foto</h2>
+      <div class="photos">
+        
+      </div>
+    </section>
+
+    <section id="kontak">
+      <h2>Kontak</h2>
+      <p>Email: azzirsyad463@gmail.com</p>
+      <p>Alamat: Semarang, Jawa Tengah</p>
+      <p>Lahir: Semarang
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; LIFE ENJOY WITHOUT DRUGS| STAY STRONG TOGETHER</p>
+  </footer>
+</body>
+</html>
